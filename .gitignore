@@ -1,0 +1,21 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build output
+build/
+target/
+*.o
+*.elf
+*.bin
+*.hex
+
+# Secrets and local config
+.env
+*.key
+*.pem
+
+# Large or copyrighted files
+papers/
